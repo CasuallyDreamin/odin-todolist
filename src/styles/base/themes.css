@@ -1,0 +1,30 @@
+:root {
+  /* Backgrounds & surfaces */
+  --color-bg: #d0f0f6;           /* lighter cyan background for higher contrast */
+  --color-surface: #ffffff;       /* main content cards stay white */
+  --color-surface-alt: #a0e0eb;   /* sidebar slightly darker cyan */
+
+  /* Accent & highlights */
+  --color-accent: #0097a7;        /* deeper, more saturated cyan for primary actions */
+  --color-accent-hover: #006978;  /* stronger hover contrast */
+  --color-accent-light: #b2ebf2;  /* subtle highlight for active states */
+  --color-accent-text: #ffffff;   /* text on accent backgrounds */
+
+  /* Danger / warnings */
+  --color-danger: #d32f2f;        /* strong red for delete/danger */
+  --color-danger-hover: #b71c1c;  /* deeper red on hover */
+
+  /* Text */
+  --color-text-primary: #002f33;  /* very dark teal for main text */
+  --color-text-secondary: #004d51;/* dark teal for secondary text */
+  --color-muted: #66c2c9;         /* soft teal for disabled/completed states */
+
+  /* Borders & shadows */
+  --color-border: #4dd0e1;        /* cyan borders for subtle card separation */
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* stronger shadow for better depth */
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --header-height: 64px;
+  --radius: 10px;
+}

@@ -1,0 +1,61 @@
+/* Project.css */
+
+/* Individual project container */
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.project:hover {
+  background-color: var(--color-hover);
+  transform: translateY(-1px);
+}
+
+/* Project title */
+.project .project-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  flex: 1;
+}
+
+/* Project actions (edit, delete) */
+.project .project-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.project .project-actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--color-accent);
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.project .project-actions button:hover {
+  color: var(--color-accent-hover);
+}
+
+/* Editable input */
+.edit-project-input {
+  flex: 1;
+  font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  outline: none;
+}
+
+.edit-project-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}

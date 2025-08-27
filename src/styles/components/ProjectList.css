@@ -1,0 +1,31 @@
+/* ProjectList.css */
+
+/* Container for project list */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+/* Scrollbar for long lists */
+.project-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.project-list::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.1);
+  border-radius: var(--radius);
+}
+
+.project-list::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .project-list {
+    gap: 0.25rem;
+    padding: 0.25rem 0;
+  }
+}

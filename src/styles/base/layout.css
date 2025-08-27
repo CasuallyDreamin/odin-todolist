@@ -1,0 +1,104 @@
+/* ----------------------------
+   Layout grid
+---------------------------- */
+body {
+  display: grid;
+  grid-template-rows: var(--header-height) 1fr;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  grid-template-areas:
+    "header header"
+    "sidebar main";
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  gap: var(--gap);
+}
+
+/* ----------------------------
+   Header
+---------------------------- */
+#header {
+  grid-area: header;
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* ----------------------------
+   Sidebar
+---------------------------- */
+#sidebar {
+  grid-area: sidebar;
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  transition: transform 0.3s ease;
+}
+
+/* ----------------------------
+   Main content
+---------------------------- */
+#main {
+  grid-area: main;
+  padding: 1rem 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+/* ----------------------------
+   Responsive behavior
+---------------------------- */
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: var(--header-height) auto 1fr;
+    grid-template-areas:
+      "header"
+      "sidebar"
+      "main";
+  }
+
+  #sidebar {
+    border-top: 1px solid #e5e7eb;
+    transform: translateY(0); /* for potential slide-in menus later */
+  }
+}
+
+/* ----------------------------
+   Smooth scrolling for main & sidebar
+---------------------------- */
+#sidebar,
+#main {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-accent) var(--color-surface);
+}
+
+#sidebar::-webkit-scrollbar,
+#main::-webkit-scrollbar {
+  width: 8px;
+}
+
+#sidebar::-webkit-scrollbar-thumb,
+#main::-webkit-scrollbar-thumb {
+  background-color: var(--color-accent);
+  border-radius: var(--radius);
+}
+
+#sidebar::-webkit-scrollbar-track,
+#main::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
